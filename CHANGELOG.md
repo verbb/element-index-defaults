@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.3 - 2026-11-30
+
+### Changed
+- Point the changelog URL at the craft-3 branch.
+
 ## 2.0.2 - 2021-11-05
 
 ### Fixed
