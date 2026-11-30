@@ -35,7 +35,7 @@
     "extra": {
         "name": "Element Index Defaults",
         "handle": "element-index-defaults",
-        "changelogUrl": "https://raw.githubusercontent.com/verbb/element-index-defaults/master/CHANGELOG.md",
+        "changelogUrl": "https://raw.githubusercontent.com/verbb/element-index-defaults/craft-3/CHANGELOG.md",
         "class": "verbb\\elementindexdefaults\\ElementIndexDefaults"
     }
 }
