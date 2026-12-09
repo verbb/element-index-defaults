@@ -38,5 +38,8 @@
         "handle": "element-index-defaults",
         "changelogUrl": "https://raw.githubusercontent.com/verbb/element-index-defaults/craft-5/CHANGELOG.md",
         "class": "verbb\\elementindexdefaults\\ElementIndexDefaults"
+    },
+    "config": {
+        "sort-packages": true
     }
 }
